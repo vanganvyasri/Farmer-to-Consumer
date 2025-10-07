@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": 1759599079195,
+      "fullName": "vanga navya sri",
+      "email": "vanganavyasri94@gmail.com",
+      "password": "$2a$10$d6TeZFFgobCW2ibvGZqLLecrAo2k7Zgytg911HbEY2JqNdUaYq/ti",
+      "role": "farmer",
+      "termsAgreed": true
+    }
+  ],
+  "products": [],
+  "orders": []
+}
